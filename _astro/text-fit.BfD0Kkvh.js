@@ -1,0 +1,1 @@
+import{C as e,L as t,T as n,w as r}from"./runtime-dom.esm-bundler.cCDC1jb5.js";import{t as i}from"./text.fit.Bn0Q3R1-.js";function a(a){let o=t(null),s=null,c=()=>{let e=o.value,t=a();!s||e&&t&&s.root===e||(s.destroy(),s=null),e&&t&&(s?s.set(t):s=i(e,t))};return r(c),n(c),e(()=>{s?.destroy(),s=null}),o}export{a as t};
