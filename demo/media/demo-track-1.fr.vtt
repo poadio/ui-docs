@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.000
+<v Hôte>Bonjour et bienvenue dans ce nouvel épisode.
+
+00:00:04.000 --> 00:00:09.000
+<v Hôte>Aujourd’hui, on parle du lecteur audio de poad UI.
+
+00:00:09.000 --> 00:00:14.500
+<v Invitée>Chaque ligne de cette transcription suit la lecture.
+
+00:00:14.500 --> 00:00:20.000
+<v Invitée>Cliquez sur une ligne : la lecture y saute aussitôt.
+
+00:00:20.000 --> 00:00:26.000
+<v Hôte>L’onde, elle, vient d’un fichier de pics précalculés.
+
+00:00:26.000 --> 00:00:32.000
+<v Invitée>Pour un fichier court sans pics, le navigateur la calcule.
+
+00:00:32.000 --> 00:00:40.000
+<v Hôte>Merci d’avoir écouté, à la semaine prochaine !

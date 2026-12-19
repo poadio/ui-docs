@@ -1,0 +1,1 @@
+var e=(...t)=>t.flatMap(t=>Array.isArray(t)?[e(...t)]:t?[t]:[]).filter(Boolean).join(` `);export{e as t};

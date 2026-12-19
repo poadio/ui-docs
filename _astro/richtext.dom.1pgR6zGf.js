@@ -1,0 +1,1 @@
+function e(e){let t=globalThis.DOMParser;if(!t)throw Error(`poad-richtext: DOMParser is not available (browser or jsdom required).`);return new t().parseFromString(e,`text/html`)}var t=()=>typeof globalThis.DOMParser==`function`,n=e=>!!e&&e.nodeType===1,r=e=>!!e&&e.nodeType===3,i=e=>Array.from(e.childNodes);export{e as a,r as i,t as n,n as r,i as t};

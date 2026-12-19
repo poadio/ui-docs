@@ -1,0 +1,1 @@
+var e=[`start`,`center`,`end`];function t(t){let n=typeof t==`string`?t.trim().toLowerCase():``;return n===`left`?`start`:n===`right`?`end`:e.includes(n)?n:null}var n=e=>{let n=t(e);return n?`poad-align-${n}`:``};function r(e){let n=t(e);return{"poad-align-start":n===`start`,"poad-align-center":n===`center`,"poad-align-end":n===`end`}}export{r as i,t as n,n as r,e as t};

@@ -1,0 +1,1 @@
+import{n as e}from"./link.machine.C0g4MlS6.js";var t=(e,t=!0)=>{if(!e||!t)return!0;if(e.status!==`ready`)return!1;let n=e.rows?.length??0;return typeof e.total==`number`?e.total===0&&n===0:n===0},n=t=>e(t,!1),r=e=>[`is-${e.size===`sm`||e.size===`lg`?e.size:`md`}`,...e.bordered?[`is-bordered`]:[]],i=e=>e===`lg`?40:e===`sm`?24:32;export{t as i,n,r,i as t};

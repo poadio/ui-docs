@@ -1,0 +1,9 @@
+# ui.poad.io — la documentation des composants poad UI
+User-agent: *
+Allow: /
+# Pages de démo (chargées en iframe par les pages de composant) et contenu par framework lu à la demande
+Disallow: /demo/
+Disallow: /ng/
+Disallow: /*/fw-*.html
+
+Sitemap: https://ui.poad.io/sitemap.xml

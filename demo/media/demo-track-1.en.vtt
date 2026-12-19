@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.000
+<v Host>Hello and welcome to this new episode.
+
+00:00:04.000 --> 00:00:09.000
+<v Host>Today we talk about the poad UI audio player.
+
+00:00:09.000 --> 00:00:14.500
+<v Guest>Each line of this transcript follows playback.
+
+00:00:14.500 --> 00:00:20.000
+<v Guest>Click a line: playback jumps there right away.
+
+00:00:20.000 --> 00:00:26.000
+<v Host>The waveform comes from a file of precomputed peaks.
+
+00:00:26.000 --> 00:00:32.000
+<v Guest>For a short file without peaks, the browser computes it.
+
+00:00:32.000 --> 00:00:40.000
+<v Host>Thanks for listening, see you next week!

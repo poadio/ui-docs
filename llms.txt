@@ -1,0 +1,151 @@
+# poad UI — ui.poad.io
+
+> poad UI: accessible, translated UI components with light and dark themes, for Angular, Next.js, React, Vue and web components, bound to poad data stores (@poadio/data).
+
+Each component page shows a live demo and the code for the chosen framework (`?fw=angular|next|react|vue|vanilla`), its full API reference (properties, events, slots, methods), keyboard, accessibility and theme tokens. The product documentation (database, auth, storage, functions, applications) is at https://docs.poad.io/ (see https://docs.poad.io/llms.txt).
+
+## English
+
+- [Accessibility & keyboard](https://ui.poad.io/en/accessibility/)
+- [AI chat](https://ui.poad.io/en/components/ai-chat/): A conversation with AI inside the page: answers shown as they arrive, attachments, a question dictated through the microphone, copy, regenerate, feedback, and the conversation kept in a store if you want.
+- [App shell](https://ui.poad.io/en/components/app-shell/): An application’s frame: the shell (bar, rail, content), the navigation drawer, the bottom navigation bar on phones and the “back to top” button.
+- [Sign-in screen](https://ui.poad.io/en/components/auth/): Sign-in, sign-up, OAuth providers, email link or code: a screen that follows the project’s auth settings and can be customised (logo, layout, accent, texts).
+- [Block editor](https://ui.poad.io/en/components/block-editor/): A document made of blocks (paragraph, heading, list, image…) that you add, move and edit, then its read-only display.
+- [Buttons](https://ui.poad.io/en/components/button/): Everything that triggers an action: the button, its toggle variant, button groups, the split button (main action and its variants) and the speed dial.
+- [Calendar & scheduler](https://ui.poad.io/en/components/calendar/): Events over time: a calendar (month, week, day) and a scheduler by resource.
+- [Cards, panels, dividers](https://ui.poad.io/en/components/card/): Framing and splitting content: card, collapsible panel, fieldset, divider, and a resizable splitter between two areas.
+- [Charts](https://ui.poad.io/en/components/chart/): Lines, bars, pies… in the theme’s colors, with their legend and an accessible table of values.
+- [Chips, tags, badges, avatars](https://ui.poad.io/en/components/chip/): Small pieces of information: chip, tag, badge, avatar and avatar group, icon.
+- [Switch, checkbox, radio, segmented](https://ui.poad.io/en/components/choices/): Choices visible at a glance: turn on or off, tick, pick one option among a few, as a list or as segmented buttons.
+- [Code & JSON editors](https://ui.poad.io/en/components/code-editor/): Code with highlighting, line numbers and shortcuts, and a JSON editor that validates what you type.
+- [Color, rating, inplace](https://ui.poad.io/en/components/colorpicker/): Less common inputs: a color, a star rating, and a text you read and then edit in place.
+- [Date](https://ui.poad.io/en/components/datepicker/): A date, a range or a date and time, typed or picked in a calendar, in the page’s language and format.
+- [Diagrams](https://ui.poad.io/en/components/diagram/): Org chart, data model, flowchart, states, network: laid out on their own.
+- [Dialog & confirmation](https://ui.poad.io/en/components/dialog/): A modal window over the page, and the confirmation that asks “Are you sure?” before an action.
+- [Drawer](https://ui.poad.io/en/components/drawer/): A panel sliding from an edge of the screen (bottom sheet on a phone) for a detail or a form.
+- [Text fields](https://ui.poad.io/en/components/field/): The field and its label, the text area, the password, and two input helpers set on an <input>: the mask and the key filter.
+- [Filter bar & comments](https://ui.poad.io/en/components/filter-bar/): Around a rows store: a filter and search bar that filters everything bound to the same store, and a comment thread that reads and adds its rows.
+- [Flow](https://ui.poad.io/en/components/flow/): Steps joined from top to bottom, with their branches.
+- [Form](https://ui.poad.io/en/components/form/): The container of a form: fields in a grid, actions row, submitted values as an object, locked while sending and announced global errors.
+- [Gantt](https://ui.poad.io/en/components/gantt/): A project’s tasks on a timeline: durations, dependencies and progress.
+- [Git graph](https://ui.poad.io/en/components/git-graph/): A project’s git history and its deployments: lanes per branch, merges, environments, commit panel.
+- [Headings and text](https://ui.poad.io/en/components/heading/): Writing a page: headings whose size is separate from their level, and paragraphs or inline texts in the wanted tone, cut cleanly, never interpreting HTML.
+- [HTML & embedded page](https://ui.poad.io/en/components/html/): Dropping in your own HTML safely (cleaned, isolated styles, {{ }} for data), and embedding a page from another site in a frame set up box by box.
+- [JSON form](https://ui.poad.io/en/components/json-form/): A form built from a JSON schema: fields, groups, repeatable lists and choices, validated with the same messages as the Form.
+- [KPIs, sparkline, usage bar, countdown, QR code](https://ui.poad.io/en/components/kpi/): Figures read at a glance: an indicator and its change, a trend curve, a bar splitting a capacity, a countdown to a deadline, and a QR code to scan or download.
+- [Layout & breakpoints](https://ui.poad.io/en/components/layout/): The building blocks that place things (stack, grid, two areas, sidebar…) and the window breakpoint, to render content depending on the width.
+- [Lists & trees](https://ui.poad.io/en/components/listbox/): Picking, ordering and distributing items: list box, order list, pick list, tree and org chart.
+- [Map · basemaps, layers, legend](https://ui.poad.io/en/components/map-layers/): What the map shows: basemaps, a layer and its row in the list, layer groups, and the legend that follows the visible layers.
+- [Map · search & GeoJSON card](https://ui.poad.io/en/components/map-search/): Searching for a place and going there, and the GeoJSON field shown as a two-sided card: the map on one side, the data on the other.
+- [Map](https://ui.poad.io/en/components/map/): The map and its chrome: the bare map, the complete chrome, the tools (measure, draw, compare), the rail and its panels, and the menu described in JSON. Basemaps, layers and the legend, then place search and the GeoJSON card, have their own page.
+- [Media picker](https://ui.poad.io/en/components/media-picker/): Choosing an image in a box: the project’s media (search, tags, drag-and-drop upload) or free images copied with their credit, details with license and alternative text.
+- [Mixed media & gallery](https://ui.poad.io/en/components/media-view/): Showing any media without knowing in advance what it is: image, video, sound, YouTube or Dailymotion video, PDF, file or link, alone or in a gallery with its full-screen viewer.
+- [Menu bar, menu & context menu](https://ui.poad.io/en/components/menubar/): An application’s menu bar (submenus, mega menu), the menu that opens on a button, and the context menu: right click, Menu key or Shift+F10 on an area, a table row or a list item.
+- [Messages, toasts, empty state](https://ui.poad.io/en/components/message/): Telling what is going on: a message set in the page, a toast that shows up for a while in a corner of the screen, or the empty state that replaces a list with no items and suggests what to do.
+- [Microphone](https://ui.poad.io/en/components/microphone/): Recording a voice with one button, seeing the sound level and the time left, listening to the take, sending it to storage and transcribing it to text.
+- [Canvas](https://ui.poad.io/en/components/node-canvas/): Panels placed freely, joined by wires.
+- [Number & slider](https://ui.poad.io/en/components/number/): Entering a quantity: typed, with its buttons and local formatting, or by dragging a slider (one value or a range).
+- [One-time code & signature](https://ui.poad.io/en/components/otp/): Two special inputs: a code received by text or email, box by box (paste included), and a signature drawn with a finger or mouse, or typed on the keyboard.
+- [Paginator, record navigator & data view](https://ui.poad.io/en/components/paginator/): Going through a long list page by page or one record after another, and showing records as a list or a grid of cards.
+- [Panel stack](https://ui.poad.io/en/components/panel-stack/): Stacked side panels to go from record to record (customer, order, product) with back bands, without losing what you typed.
+- [PDF viewer](https://ui.poad.io/en/components/pdf-viewer/): Reading a PDF inside the page: pages drawn on the fly, thumbnails, zoom, rotation, highlighted search, selectable text, download and print, even for a document of several hundred pages.
+- [Progress & loading](https://ui.poad.io/en/components/progress/): Showing progress or waiting: progress bar, meter, spinner, skeleton of the coming content and an overlay that blocks an area.
+- [Rich text](https://ui.poad.io/en/components/richtext/): Formatted text (bold, lists, links, headings) with its toolbar, and clean HTML as output.
+- [Scanner](https://ui.poad.io/en/components/scanner/): Reading a QR code or a barcode with the phone or computer camera, and finding the record that carries that code.
+- [3D scene](https://ui.poad.io/en/components/scene3d/): 3D objects placed by the rows of a store: shapes or glTF models, animated, to look at from every angle.
+- [Dropdowns](https://ui.poad.io/en/components/select/): Picking from a list that opens: one value, a checkbox and its scope on one line, several (chips, select all), free typing guided by suggestions, or a node in a tree. Never a native <select>.
+- [Stepper, breadcrumb, link](https://ui.poad.io/en/components/stepper/): Telling where you are and leading elsewhere: the steps of a process, the page’s path in the site, and the link, safe and accessible.
+- [Table · editing, order, virtual](https://ui.poad.io/en/components/table-edit/): Editing data in the table or in a dialog, reordering rows, and scrolling thousands of rows without slowing down.
+- [Table · grid, menu, filters, panel](https://ui.poad.io/en/components/table-grid/): The table as a work grid: row numbers, grouped headers and density, column menu, column order and chooser, filters, filter chips and side panel.
+- [Table · small screens & columns](https://ui.poad.io/en/components/table-responsive/): A table readable everywhere: as cards on a phone, with columns frozen while scrolling and widths you adjust with mouse or keyboard.
+- [Table · tree & groups](https://ui.poad.io/en/components/table-tree/): Hierarchical rows: a tree table, row groups with their totals, and the zone where you drop a column to group by.
+- [Table](https://ui.poad.io/en/components/table/): The data table: columns, sorting, selection, pagination, then row actions, the detail row and CSV export. The other “Table” pages show its advanced features.
+- [Tabs & accordion](https://ui.poad.io/en/components/tabs/): Showing one part of a content at a time: tabs side by side, or panels expanding one under the other.
+- [Task board](https://ui.poad.io/en/components/taskboard/): Task cards in columns (to do, doing, done), moved with mouse or keyboard.
+- [Timeline, carousel, image](https://ui.poad.io/en/components/timeline/): Telling and showing: a sequence of events, a carousel scrolling through contents, an image you enlarge.
+- [Tooltip & popover](https://ui.poad.io/en/components/tooltip/): A short hint on hover or focus, and a floating panel stuck to its trigger for richer content.
+- [File upload](https://ui.poad.io/en/components/upload/): Dropping or picking files, checking them (type, size, count) and following their upload.
+- [Video and audio](https://ui.poad.io/en/components/video/): Playing media with polished controls: a video player with subtitles, audio tracks and chapters, an audio player with waveform, transcript and playlist.
+- [Whiteboard](https://ui.poad.io/en/components/whiteboard/): A shared whiteboard: sticky notes, shapes, arrows and mind maps, in real time.
+- [Stores (@poadio/data) · Formula](https://ui.poad.io/en/data/formula/)
+- [Stores (@poadio/data) · Get started](https://ui.poad.io/en/data/)
+- [Stores (@poadio/data) · Reference](https://ui.poad.io/en/data/reference/)
+- [How it is made](https://ui.poad.io/en/how-it-works/)
+- [Languages (i18n)](https://ui.poad.io/en/i18n/)
+- [Icons](https://ui.poad.io/en/icons/)
+- [poad UI — One library to serve them all](https://ui.poad.io/en/): Components that work with the keyboard and screen readers, translated, in light or dark theme — in your framework: Angular, Next.js, React, Vue or web components.
+- [Installation](https://ui.poad.io/en/installation/)
+- [Tokens & themes](https://ui.poad.io/en/tokens/)
+
+## Français
+
+- [Accessibilité et clavier](https://ui.poad.io/fr/accessibility/)
+- [Chat IA](https://ui.poad.io/fr/components/ai-chat/): Une conversation avec l’IA dans la page : réponses affichées au fil de l’eau, pièces jointes, question dictée au micro, copier, régénérer, avis, et la conversation gardée dans un store si vous le voulez.
+- [Coquille d’application](https://ui.poad.io/fr/components/app-shell/): L’ossature d’une application : la coquille (barre, rail, contenu), le tiroir de navigation, la barre de navigation basse sur téléphone et le bouton « remonter en haut ».
+- [Écran de connexion](https://ui.poad.io/fr/components/auth/): Connexion, inscription, fournisseurs OAuth, lien ou code par e-mail : un écran qui suit les réglages de l’auth du projet et se personnalise (logo, mise en page, accent, textes).
+- [Éditeur par blocs](https://ui.poad.io/fr/components/block-editor/): Un document fait de blocs (paragraphe, titre, liste, image…) qu’on ajoute, déplace et édite, puis son affichage en lecture seule.
+- [Boutons](https://ui.poad.io/fr/components/button/): Tout ce qui déclenche une action : le bouton, sa variante à bascule, les groupes de boutons, le bouton scindé (action principale et ses variantes) et les actions rapides qui se déploient.
+- [Calendrier et planning](https://ui.poad.io/fr/components/calendar/): Des évènements dans le temps : un calendrier (mois, semaine, jour) et un planning par ressource.
+- [Cartes, panneaux, séparateurs](https://ui.poad.io/fr/components/card/): Encadrer et découper un contenu : carte, panneau repliable, groupe de champs, séparateur, et séparateur redimensionnable entre deux zones.
+- [Graphiques](https://ui.poad.io/fr/components/chart/): Courbes, barres, secteurs… dans les couleurs du thème, avec leur légende et un tableau accessible des valeurs.
+- [Puces, étiquettes, pastilles, avatars](https://ui.poad.io/fr/components/chip/): Les petits éléments d’information : puce, étiquette, pastille, avatar et groupe d’avatars, icône.
+- [Interrupteur, case, radio, segmenté](https://ui.poad.io/fr/components/choices/): Les choix visibles d’un coup d’œil : allumer ou éteindre, cocher, choisir une option parmi quelques-unes, en liste ou en boutons segmentés.
+- [Éditeurs de code et JSON](https://ui.poad.io/fr/components/code-editor/): Du code avec sa coloration, sa numérotation et ses raccourcis, et un éditeur JSON qui valide ce qu’on écrit.
+- [Couleur, note, édition sur place](https://ui.poad.io/fr/components/colorpicker/): Des saisies plus rares : une couleur, une note en étoiles, et un texte qu’on lit puis qu’on édite sur place.
+- [Date](https://ui.poad.io/fr/components/datepicker/): Une date, un intervalle ou une date et une heure, saisis au clavier ou choisis dans un calendrier, dans la langue et le format de la page.
+- [Diagrammes](https://ui.poad.io/fr/components/diagram/): Organigramme, schéma de données, logigramme, états, réseau : mis en page tout seuls.
+- [Dialogue et confirmation](https://ui.poad.io/fr/components/dialog/): Une fenêtre modale au-dessus de la page, et la confirmation qui demande « Êtes-vous sûr ? » avant une action.
+- [Tiroir](https://ui.poad.io/fr/components/drawer/): Un panneau qui glisse depuis un bord de l’écran (feuille basse sur un téléphone) pour un détail ou un formulaire.
+- [Champs de saisie](https://ui.poad.io/fr/components/field/): Le champ et son libellé, la zone de texte, le mot de passe, et deux aides de saisie posées sur un <input> : le masque et le filtre de touches.
+- [Barre de filtres et commentaires](https://ui.poad.io/fr/components/filter-bar/): Autour d’un store de lignes : une barre de filtres et de recherche qui filtre tout ce qui est lié au même store, et un fil de commentaires qui lit et ajoute ses lignes.
+- [Flow](https://ui.poad.io/fr/components/flow/): Des étapes reliées de haut en bas, avec leurs branches.
+- [Formulaire](https://ui.poad.io/fr/components/form/): Le conteneur d’un formulaire : champs en grille, rangée d’actions, valeurs soumises en objet, blocage pendant l’envoi et erreurs globales annoncées.
+- [Gantt](https://ui.poad.io/fr/components/gantt/): Les tâches d’un projet sur une frise : durées, dépendances et avancement.
+- [Graphe git](https://ui.poad.io/fr/components/git-graph/): L’historique git d’un projet et ses déploiements : couloirs par branche, fusions, environnements, panneau du commit.
+- [Titres et textes](https://ui.poad.io/fr/components/heading/): Écrire une page : des titres dont la taille est séparée du niveau, et des paragraphes ou textes en ligne dans le ton voulu, coupés proprement, sans jamais interpréter de HTML.
+- [HTML et page intégrée](https://ui.poad.io/fr/components/html/): Poser votre propre HTML sans risque (nettoyé, styles isolés, {{ }} pour les données), et intégrer la page d’un autre site dans un cadre réglé case par case.
+- [Formulaire JSON](https://ui.poad.io/fr/components/json-form/): Un formulaire construit depuis un schéma JSON : champs, groupes, listes répétables et choix, validés avec les mêmes messages que le Formulaire.
+- [Indicateurs, tendance, répartition, compte à rebours, QR code](https://ui.poad.io/fr/components/kpi/): Des chiffres qui se lisent d’un coup d’œil : un indicateur et sa variation, une courbe de tendance, une barre de répartition d’une capacité, un compte à rebours jusqu’à une échéance, et un QR code à scanner ou télécharger.
+- [Mise en page et points de rupture](https://ui.poad.io/fr/components/layout/): Les briques qui placent les choses (pile, grille, deux zones, panneau latéral…) et le point de rupture de la fenêtre, pour rendre un contenu selon la largeur.
+- [Listes et arbres](https://ui.poad.io/fr/components/listbox/): Choisir, ordonner et répartir des éléments : liste de sélection, liste réordonnable, double liste, arbre et organigramme.
+- [Carte · fonds, couches, légende](https://ui.poad.io/fr/components/map-layers/): Ce qu’on affiche sur la carte : les fonds de carte, une couche et sa ligne dans la liste, les groupes de couches, et la légende qui suit les couches visibles.
+- [Carte · recherche et fiche GeoJSON](https://ui.poad.io/fr/components/map-search/): Chercher un lieu et y aller, et le champ GeoJSON présenté en carte recto verso : la carte d’un côté, les données de l’autre.
+- [Carte](https://ui.poad.io/fr/components/map/): La carte et son habillage : la carte seule, l’habillage complet, les outils (mesure, dessin, comparaison), le rail et ses panneaux, et le menu décrit en JSON. Les fonds, les couches et la légende, puis la recherche de lieu et la fiche GeoJSON, ont leur page.
+- [Sélecteur de médias](https://ui.poad.io/fr/components/media-picker/): Choisir une image dans une boîte : les médias du projet (recherche, tags, envoi glissé-déposé) ou des images libres copiées avec leur crédit, détail avec licence et texte alternatif.
+- [Médias de types mêlés et galerie](https://ui.poad.io/fr/components/media-view/): Montrer n’importe quel média sans savoir d’avance ce que c’est : image, vidéo, son, vidéo YouTube ou Dailymotion, PDF, fichier ou lien, seul ou dans une galerie avec sa visionneuse plein écran.
+- [Barre de menus, menu et menu contextuel](https://ui.poad.io/fr/components/menubar/): La barre de menus d’une application (sous-menus, méga-menu), le menu qui s’ouvre sur un bouton, et le menu contextuel : clic droit, touche Menu ou Maj+F10 sur une zone, une ligne de tableau ou de liste.
+- [Messages, toasts, état vide](https://ui.poad.io/fr/components/message/): Dire ce qui se passe : un message posé dans la page, un toast qui apparaît un moment dans un coin de l’écran, ou l’état vide qui remplace une liste sans élément et propose quoi faire.
+- [Microphone](https://ui.poad.io/fr/components/microphone/): Enregistrer la voix d’un bouton, voir le niveau sonore et le temps qui reste, écouter la prise, l’envoyer au stockage et la transcrire en texte.
+- [Canevas](https://ui.poad.io/fr/components/node-canvas/): Des panneaux posés librement, reliés par des fils.
+- [Nombre et curseur](https://ui.poad.io/fr/components/number/): Saisir une quantité : au clavier, avec ses boutons et sa mise en forme locale, ou en glissant un curseur (une valeur ou un intervalle).
+- [Code à usage unique et signature](https://ui.poad.io/fr/components/otp/): Deux saisies particulières : un code reçu par SMS ou courriel, case par case (collage compris), et une signature tracée au doigt ou à la souris, ou tapée au clavier.
+- [Paginateur, navigateur d’enregistrements et vue de données](https://ui.poad.io/fr/components/paginator/): Parcourir une longue liste page par page ou une fiche après l’autre, et afficher des enregistrements en liste ou en grille de cartes.
+- [Pile de panneaux](https://ui.poad.io/fr/components/panel-stack/): Des panneaux latéraux empilés pour aller de fiche en fiche (client, commande, produit) avec des bandes de retour, sans perdre la saisie en cours.
+- [Visionneuse PDF](https://ui.poad.io/fr/components/pdf-viewer/): Lire un PDF dans la page : pages dessinées à la volée, miniatures, zoom, rotation, recherche surlignée, texte sélectionnable, téléchargement et impression, même pour une pièce de plusieurs centaines de pages.
+- [Progression et attente](https://ui.poad.io/fr/components/progress/): Montrer une avancée ou une attente : barre de progression, jauge, indicateur de chargement, squelette du contenu à venir et voile qui bloque une zone.
+- [Texte riche](https://ui.poad.io/fr/components/richtext/): Un texte mis en forme (gras, listes, liens, titres) avec sa barre d’outils, et un HTML propre en sortie.
+- [Scanner](https://ui.poad.io/fr/components/scanner/): Lire un QR code ou un code-barres avec la caméra du téléphone ou de l’ordinateur, et retrouver la fiche qui porte ce code.
+- [Scène 3D](https://ui.poad.io/fr/components/scene3d/): Des objets 3D posés par les lignes d’un store : formes ou modèles glTF, animés, à regarder sous tous les angles.
+- [Listes déroulantes](https://ui.poad.io/fr/components/select/): Choisir dans une liste qui s’ouvre : une valeur, une case et sa portée sur une ligne, plusieurs (puces, tout cocher), une saisie libre guidée par des suggestions, ou un nœud dans un arbre. Jamais de <select> natif.
+- [Étapes, fil d’Ariane, lien](https://ui.poad.io/fr/components/stepper/): Dire où l’on en est et mener ailleurs : les étapes d’un parcours, le chemin de la page dans le site, et le lien, sûr et accessible.
+- [Table · édition, ordre, virtuel](https://ui.poad.io/fr/components/table-edit/): Modifier les données dans la table ou dans une boîte de dialogue, réordonner les lignes, et faire défiler des milliers de lignes sans ralentir.
+- [Table · grille, menu, filtres, panneau](https://ui.poad.io/fr/components/table-grid/): La table en grille de travail : numéros de ligne, en-têtes groupés et densité, menu de colonne, ordre et choix des colonnes, filtres, puces de filtre et panneau latéral.
+- [Table · petit écran et colonnes](https://ui.poad.io/fr/components/table-responsive/): Une table lisible partout : en fiches sur un téléphone, avec des colonnes figées au défilement et des largeurs qu’on ajuste à la souris ou au clavier.
+- [Table · arbre et groupes](https://ui.poad.io/fr/components/table-tree/): Des lignes hiérarchisées : une table en arbre, des groupes de lignes avec leurs totaux, et la zone où l’on dépose une colonne pour grouper.
+- [Table](https://ui.poad.io/fr/components/table/): La table de données : colonnes, tri, sélection, pagination, puis les actions par ligne, la ligne de détail et l’export CSV. Les autres pages « Table » montrent ses fonctionnalités avancées.
+- [Onglets et accordéon](https://ui.poad.io/fr/components/tabs/): Montrer une partie d’un contenu à la fois : des onglets côte à côte, ou des panneaux qui se déplient l’un sous l’autre.
+- [Tableau de tâches](https://ui.poad.io/fr/components/taskboard/): Des cartes de tâches en colonnes (à faire, en cours, fait), qu’on déplace à la souris ou au clavier.
+- [Chronologie, carrousel, image](https://ui.poad.io/fr/components/timeline/): Raconter et montrer : une suite d’évènements, un carrousel qui fait défiler des contenus, une image qu’on agrandit.
+- [Info-bulle et popover](https://ui.poad.io/fr/components/tooltip/): Une aide courte au survol ou au focus, et un panneau flottant collé à son déclencheur pour un contenu plus riche.
+- [Envoi de fichiers](https://ui.poad.io/fr/components/upload/): Déposer ou choisir des fichiers, les contrôler (type, taille, nombre) et suivre leur envoi.
+- [Vidéo et audio](https://ui.poad.io/fr/components/video/): Lire un média avec des commandes soignées : un lecteur vidéo avec sous-titres, pistes audio et chapitres, un lecteur audio avec onde, transcription et liste de lecture.
+- [Tableau blanc](https://ui.poad.io/fr/components/whiteboard/): Un tableau blanc à plusieurs : post-it, formes, flèches et carte mentale, en temps réel.
+- [Stores (@poadio/data) · Formule](https://ui.poad.io/fr/data/formula/)
+- [Stores (@poadio/data) · Démarrer](https://ui.poad.io/fr/data/)
+- [Stores (@poadio/data) · Référence](https://ui.poad.io/fr/data/reference/)
+- [Comment c’est fait](https://ui.poad.io/fr/how-it-works/)
+- [Langues (i18n)](https://ui.poad.io/fr/i18n/)
+- [Icônes](https://ui.poad.io/fr/icons/)
+- [poad UI — Une bibliothèque pour les servir tous](https://ui.poad.io/fr/): Des composants accessibles au clavier et aux lecteurs d’écran, traduits, en thème clair ou sombre — dans votre framework : Angular, Next.js, React, Vue ou composants web.
+- [Installation](https://ui.poad.io/fr/installation/)
+- [Jetons et thèmes](https://ui.poad.io/fr/tokens/)

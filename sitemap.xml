@@ -1,0 +1,703 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://ui.poad.io/en/accessibility/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/accessibility/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/ai-chat/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/ai-chat/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/ai-chat/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/app-shell/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/app-shell/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/app-shell/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/auth/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/auth/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/auth/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/block-editor/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/block-editor/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/block-editor/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/button/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/button/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/button/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/calendar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/calendar/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/calendar/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/card/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/card/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/card/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/chart/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/chart/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/chart/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/chip/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/chip/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/chip/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/choices/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/choices/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/choices/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/code-editor/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/code-editor/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/code-editor/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/colorpicker/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/colorpicker/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/colorpicker/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/datepicker/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/datepicker/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/datepicker/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/diagram/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/diagram/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/diagram/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/dialog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/dialog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/dialog/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/drawer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/drawer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/drawer/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/field/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/field/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/field/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/filter-bar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/filter-bar/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/filter-bar/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/flow/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/flow/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/flow/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/form/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/form/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/form/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/gantt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/gantt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/gantt/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/git-graph/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/git-graph/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/git-graph/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/heading/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/heading/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/heading/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/html/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/html/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/html/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/json-form/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/json-form/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/json-form/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/kpi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/kpi/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/kpi/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/layout/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/layout/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/layout/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/listbox/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/listbox/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/listbox/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/map-layers/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/map-layers/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/map-layers/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/map-search/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/map-search/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/map-search/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/map/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/map/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/map/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/media-picker/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/media-picker/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/media-picker/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/media-view/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/media-view/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/media-view/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/menubar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/menubar/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/menubar/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/message/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/message/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/message/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/microphone/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/microphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/microphone/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/node-canvas/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/node-canvas/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/node-canvas/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/number/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/number/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/number/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/otp/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/otp/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/otp/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/paginator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/paginator/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/paginator/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/panel-stack/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/panel-stack/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/panel-stack/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/pdf-viewer/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/pdf-viewer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/pdf-viewer/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/progress/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/progress/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/progress/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/richtext/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/richtext/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/richtext/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/scanner/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/scanner/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/scanner/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/scene3d/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/scene3d/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/scene3d/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/select/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/select/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/select/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/stepper/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/stepper/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/stepper/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/table-edit/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/table-edit/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/table-edit/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/table-grid/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/table-grid/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/table-grid/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/table-responsive/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/table-responsive/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/table-responsive/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/table-tree/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/table-tree/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/table-tree/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/table/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/table/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/table/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/tabs/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/tabs/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/tabs/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/taskboard/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/taskboard/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/taskboard/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/timeline/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/timeline/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/timeline/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/tooltip/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/tooltip/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/tooltip/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/upload/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/upload/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/upload/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/video/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/video/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/video/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/components/whiteboard/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/whiteboard/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/whiteboard/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/data/formula/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/data/formula/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/data/formula/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/data/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/data/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/data/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/data/reference/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/data/reference/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/data/reference/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/how-it-works/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/how-it-works/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/how-it-works/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/i18n/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/i18n/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/i18n/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/icons/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/icons/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/icons/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/installation/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/installation/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/installation/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/en/tokens/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/tokens/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/tokens/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/accessibility/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/accessibility/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/accessibility/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/ai-chat/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/ai-chat/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/ai-chat/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/app-shell/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/app-shell/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/app-shell/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/auth/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/auth/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/auth/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/block-editor/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/block-editor/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/block-editor/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/button/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/button/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/button/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/calendar/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/calendar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/calendar/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/card/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/card/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/card/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/chart/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/chart/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/chart/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/chip/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/chip/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/chip/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/choices/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/choices/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/choices/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/code-editor/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/code-editor/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/code-editor/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/colorpicker/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/colorpicker/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/colorpicker/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/datepicker/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/datepicker/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/datepicker/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/diagram/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/diagram/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/diagram/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/dialog/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/dialog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/dialog/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/drawer/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/drawer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/drawer/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/field/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/field/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/field/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/filter-bar/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/filter-bar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/filter-bar/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/flow/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/flow/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/flow/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/form/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/form/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/form/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/gantt/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/gantt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/gantt/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/git-graph/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/git-graph/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/git-graph/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/heading/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/heading/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/heading/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/html/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/html/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/html/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/json-form/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/json-form/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/json-form/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/kpi/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/kpi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/kpi/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/layout/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/layout/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/layout/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/listbox/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/listbox/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/listbox/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/map-layers/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/map-layers/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/map-layers/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/map-search/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/map-search/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/map-search/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/map/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/map/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/map/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/media-picker/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/media-picker/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/media-picker/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/media-view/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/media-view/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/media-view/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/menubar/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/menubar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/menubar/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/message/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/message/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/message/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/microphone/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/microphone/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/microphone/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/node-canvas/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/node-canvas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/node-canvas/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/number/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/number/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/number/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/otp/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/otp/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/otp/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/paginator/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/paginator/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/paginator/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/panel-stack/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/panel-stack/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/panel-stack/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/pdf-viewer/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/pdf-viewer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/pdf-viewer/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/progress/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/progress/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/progress/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/richtext/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/richtext/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/richtext/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/scanner/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/scanner/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/scanner/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/scene3d/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/scene3d/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/scene3d/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/select/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/select/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/select/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/stepper/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/stepper/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/stepper/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/table-edit/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/table-edit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/table-edit/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/table-grid/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/table-grid/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/table-grid/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/table-responsive/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/table-responsive/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/table-responsive/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/table-tree/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/table-tree/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/table-tree/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/table/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/table/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/table/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/tabs/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/tabs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/tabs/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/taskboard/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/taskboard/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/taskboard/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/timeline/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/timeline/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/timeline/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/tooltip/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/tooltip/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/tooltip/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/upload/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/upload/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/upload/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/video/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/video/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/video/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/components/whiteboard/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/components/whiteboard/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/components/whiteboard/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/data/formula/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/data/formula/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/data/formula/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/data/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/data/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/data/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/data/reference/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/data/reference/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/data/reference/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/how-it-works/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/how-it-works/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/how-it-works/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/i18n/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/i18n/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/i18n/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/icons/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/icons/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/icons/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/installation/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/installation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/installation/"/>
+  </url>
+  <url>
+    <loc>https://ui.poad.io/fr/tokens/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ui.poad.io/fr/tokens/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ui.poad.io/en/tokens/"/>
+  </url>
+</urlset>
